@@ -1,8 +1,8 @@
 {
-  "version": "0.5.0",
-  "download_url": "https://raw.githubusercontent.com/siroiinugr-wq/imm-web-kit-updates/main/imm-web-kit-v0.5.0.zip",
+  "version": "0.5.1",
+  "download_url": "https://raw.githubusercontent.com/siroiinugr-wq/imm-web-kit-updates/main/imm-web-kit-v0.5.1.zip",
   "requires": "6.4",
   "requires_php": "7.4",
   "tested": "6.9",
-  "changelog": "<p>アプリのデモメニューに4アプリ（予約管理・レシピ原価管理・経理自動化・SNS投稿）を追加</p>"
+  "changelog": "<p>表記を「株式会社イム」から「いわくにデザイン」に変更</p>"
 }
