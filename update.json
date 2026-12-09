@@ -1,8 +1,8 @@
 {
-  "version": "0.5.2",
-  "download_url": "https://raw.githubusercontent.com/siroiinugr-wq/imm-web-kit-updates/main/imm-web-kit-v0.5.2.zip",
+  "version": "0.6.0",
+  "download_url": "https://raw.githubusercontent.com/siroiinugr-wq/imm-web-kit-updates/main/imm-web-kit-v0.6.0.zip",
   "requires": "6.4",
   "requires_php": "7.4",
   "tested": "6.9",
-  "changelog": "<p>「再確認」を押すと更新情報をすぐ取り直すように修正</p>"
+  "changelog": "<p>「追加できる機能」に案内だけの機能を38件に拡充（まとまり表示・相場はマスターの設定画面だけ）</p>"
 }
