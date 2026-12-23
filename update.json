@@ -1,8 +1,8 @@
 {
-  "version": "0.7.0",
-  "download_url": "https://raw.githubusercontent.com/siroiinugr-wq/imm-web-kit-updates/main/imm-web-kit-v0.7.0.zip",
+  "version": "0.7.1",
+  "download_url": "https://raw.githubusercontent.com/siroiinugr-wq/imm-web-kit-updates/main/imm-web-kit-v0.7.1.zip",
   "requires": "6.4",
   "requires_php": "7.4",
   "tested": "6.9",
-  "changelog": "<p>「追加できる機能」をカテゴリーごとのアコーディオンに・各機能にいわくにデザインのデモ記事へのリンク（設定でオン、既定はオフ）</p>"
+  "changelog": "<p>マスターの左メニューにも「追加できる機能」のまとまりを表示・デモ画面の言い回しを「導入のご相談はこちら」などに変更・デモ記事へのリンクと「アプリを試す」を最初から表示</p>"
 }
