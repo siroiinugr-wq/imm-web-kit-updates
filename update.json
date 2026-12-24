@@ -1,8 +1,8 @@
 {
-  "version": "0.7.1",
-  "download_url": "https://raw.githubusercontent.com/siroiinugr-wq/imm-web-kit-updates/main/imm-web-kit-v0.7.1.zip",
+  "version": "0.7.2",
+  "download_url": "https://raw.githubusercontent.com/siroiinugr-wq/imm-web-kit-updates/main/imm-web-kit-v0.7.2.zip",
   "requires": "6.4",
   "requires_php": "7.4",
   "tested": "6.9",
-  "changelog": "<p>マスターの左メニューにも「追加できる機能」のまとまりを表示・デモ画面の言い回しを「導入のご相談はこちら」などに変更・デモ記事へのリンクと「アプリを試す」を最初から表示</p>"
+  "changelog": "<p>不具合の修正：「再確認」1回で新しい版が見つかる・ログインのロックが30分で終わる・パスワード再設定の案内を正しく表示・設定画面をスマホで横にはみ出さない・デモからダウンロードできる・「ご利用中」の文字を読みやすく</p>"
 }
